@@ -15,3 +15,11 @@ A simple Python application to manage student tasks.
 
 ## Author
 Student Developer
+
+## Features
+- Add student tasks
+- View student tasks
+- Delete student tasks
+
+## Learning Goal
+Learning Git and GitHub through project-based learning.
