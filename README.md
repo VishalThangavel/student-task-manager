@@ -12,3 +12,6 @@ A simple Python application to manage student tasks.
 - Python
 - Git
 - GitHub
+
+## Author
+Student Developer
